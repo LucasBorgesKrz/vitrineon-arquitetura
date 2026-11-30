@@ -73,7 +73,7 @@ Marque o que encontrou. Isso ajuda a escrever comentários específicos.
 
 ## 4. Exemplos de comentários
 
-| ❌ Comentário raso | ✅ Comentário profissional |
+| Comentário raso | Comentário profissional |
 |---|---|
 | "Achei o diagrama legal." | "O diagrama de componentes deixa clara a separação entre Catálogo e Pedidos, o que atende ao requisito de escalar a busca de forma independente." |
 | "Muito complexo." | "A escolha de 8 microsserviços para uma equipe de 4 pessoas aumenta o custo de operação (manutenibilidade). Um monolito modular com 2 serviços extraídos atenderia aos mesmos RNFs de escala." |
